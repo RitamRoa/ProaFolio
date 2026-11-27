@@ -233,6 +233,18 @@ export const hobbies = [
 
 export const posts: Post[] = [
   {
+    id: "christ-rp",
+    title: "Research Paper Presentation at AISES 2026",
+    date: "2026-09-25",
+    caption: "Research Paper Presentation at AISES 2026 Conference on SPARS: WIFI CSI based passive human sensing",
+    venue: "Christ Kengeri Campus",
+    folder: "christ-rp",
+    images: [
+      "/features_posts/christ-rp/1.jpeg",
+      "/features_posts/christ-rp/2.jpeg"
+    ]
+  },
+  {
     id: "trading-interning",
     title: "Trading and interning going hand in hand",
     date: "2026-07-14",
