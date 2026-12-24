@@ -209,7 +209,7 @@ export function HeroSection() {
                         Book a call
                       </Link>
                       <Link
-                        href="/Ritam_Rao___Resume-3.pdf"
+                        href="/Ritam_Rao___Resume.pdf"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="bg-[#44444E] text-[#D3DAD9] px-4 py-1.5 text-[10px] font-bold shadow-lg hover:brightness-110 transition-all border border-[#D3DAD9]/10"
@@ -419,7 +419,7 @@ export function HeroSection() {
                         Book a call
                       </Link>
                       <Link
-                        href="/Ritam_Rao___Resume-3.pdf"
+                        href="/Ritam_Rao___Resume.pdf"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="bg-[#44444E] text-[#D3DAD9] px-4 py-1.5 text-[10px] font-bold shadow-lg hover:brightness-110 transition-all border border-[#D3DAD9]/10"
